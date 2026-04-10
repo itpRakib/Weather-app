@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="background-glow"></div>
+    <div class="container">
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Live weather in any city</p>
+                <h1>Weather App</h1>
+                <p class="subtitle">Search for a city and get instant temperature, wind, and hourly forecast.</p>
+            </div>
+        </header>
+        <form id="weather-form" aria-label="Weather search form">
+            <label for="city-input" class="sr-only">City name</label>
+            <input type="text" id="city-input" name="city" placeholder="Search a city, for example London"
+                autocomplete="off" />
+            <button type="submit">Check Weather</button>
+        </form>
+        <div id="error-message" class="error-message" aria-live="polite"></div>
+        <section id="weather-data" class="weather-card hidden">
+            <div class="weather-main">
+                <div class="weather-left">
+                    <div class="icon"></div>
+                    <div class="temperature"></div>
+                </div>
+                <div class="weather-right">
+                    <div class="location"></div>
+                    <div class="description"></div>
+                    <div class="updated"></div>
+                </div>
+            </div>
+            <div class="details"></div>
+        </section>
+        <p class="note">Powered by Open-Meteo</p>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
